@@ -1,0 +1,19 @@
+@model List<ConsumoApi.Models.Filme>
+
+@{
+    ViewData["Title"] = "Filmes Populares";
+}
+
+<div class="container mt-5">
+    <div class="row mb-4 text-center">
+        <h1 class="display-4 fw-bold">CineTrends</h1>
+        <p class="lead text-muted">Os filmes mais populares da semana</p>
+    </div>
+
+    <div class="row">
+        @foreach (var movie in Model)
+        {
+            <partial name="_FilmeCard" model="movie" />
+        }
+    </div>
+</div>

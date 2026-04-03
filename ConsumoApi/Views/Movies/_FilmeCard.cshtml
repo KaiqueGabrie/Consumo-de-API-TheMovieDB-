@@ -1,0 +1,14 @@
+@model ConsumoApi.Models.Filme
+
+<div class="col-md-3 mb-4">
+    <div class="card h-100 shadow-sm border-0">
+        <img src="@Model.PosterUrlComplete" class="card-img-top" alt="@Model.Titulo">
+        <div class="card-body text-center">
+            <h6 class="card-title fw-bold">@Model.Titulo</h6>
+            <div class="badge bg-warning text-dark">
+                ⭐ @Model.Avaliacao.ToString("F1")
+            </div>
+            <p class="card-text mt-2 small text-muted">@Model.DataLancamento</p>
+        </div>
+    </div>
+</div>
